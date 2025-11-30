@@ -5,15 +5,7 @@ import { createAccount as createAccountService } from '@/services/createAccount'
 import { Eip1193Provider } from 'ethers';
 import { useJWT } from '@/context/JWTContext';
 import axios from 'axios';
-
-interface Token {
-  address: string;
-  name: string;
-  symbol: string;
-  decimals: number;
-  balance: string;
-  network: string;
-}
+import { Token } from '@/types/token';
 
 export const useActions = () => {
   const { walletProvider } : { walletProvider: Eip1193Provider} = useAppKitProvider('eip155');
